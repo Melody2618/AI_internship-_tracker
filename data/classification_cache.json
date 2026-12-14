@@ -1387,12 +1387,12 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-axon-8037929003": {
+  "greenhouse-axon-8037930003": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-axon-8037930003": {
+  "greenhouse-axon-8037929003": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -1441,12 +1441,12 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-axon-8189009003": {
+  "greenhouse-axon-8009625003": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-axon-8009625003": {
+  "greenhouse-axon-8189009003": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -1490,7 +1490,7 @@
       "General/Other"
     ]
   },
-  "greenhouse-axon-7786101003": {
+  "greenhouse-axon-7786097003": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -1500,7 +1500,7 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-axon-7786097003": {
+  "greenhouse-axon-7786101003": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -1701,12 +1701,12 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-axon-8037936003": {
+  "greenhouse-axon-8037935003": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-axon-8037935003": {
+  "greenhouse-axon-8037936003": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -1732,6 +1732,11 @@
     "majors": []
   },
   "greenhouse-axon-7704221003": {
+    "is_internship": false,
+    "engineering_relevant": false,
+    "majors": []
+  },
+  "greenhouse-block-5232006008": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -1762,11 +1767,6 @@
     "majors": []
   },
   "greenhouse-block-5232005008": {
-    "is_internship": false,
-    "engineering_relevant": false,
-    "majors": []
-  },
-  "greenhouse-block-5232006008": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -4592,17 +4592,17 @@
       "General/Other"
     ]
   },
+  "greenhouse-stripe-7292520": {
+    "is_internship": false,
+    "engineering_relevant": false,
+    "majors": []
+  },
   "greenhouse-stripe-7476555": {
     "is_internship": false,
     "engineering_relevant": true,
     "majors": [
       "General/Other"
     ]
-  },
-  "greenhouse-stripe-7292520": {
-    "is_internship": false,
-    "engineering_relevant": false,
-    "majors": []
   },
   "greenhouse-stripe-8131144": {
     "is_internship": false,
@@ -4686,12 +4686,12 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-stripe-8194291": {
+  "greenhouse-stripe-8194287": {
     "is_internship": true,
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-stripe-8194287": {
+  "greenhouse-stripe-8194291": {
     "is_internship": true,
     "engineering_relevant": false,
     "majors": []
@@ -4765,12 +4765,12 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-stripe-8195058": {
+  "greenhouse-stripe-8112448": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-stripe-8112448": {
+  "greenhouse-stripe-8195058": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -4887,14 +4887,14 @@
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8267102": {
+  "greenhouse-stripe-8203966": {
     "is_internship": false,
     "engineering_relevant": true,
     "majors": [
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8203966": {
+  "greenhouse-stripe-8267102": {
     "is_internship": false,
     "engineering_relevant": true,
     "majors": [
@@ -4913,6 +4913,13 @@
       "General/Other"
     ]
   },
+  "greenhouse-stripe-8080454": {
+    "is_internship": false,
+    "engineering_relevant": true,
+    "majors": [
+      "General/Other"
+    ]
+  },
   "greenhouse-stripe-8338849": {
     "is_internship": false,
     "engineering_relevant": true,
@@ -4920,7 +4927,7 @@
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8080454": {
+  "greenhouse-stripe-8203973": {
     "is_internship": false,
     "engineering_relevant": true,
     "majors": [
@@ -4931,13 +4938,6 @@
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
-  },
-  "greenhouse-stripe-8203973": {
-    "is_internship": false,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other"
-    ]
   },
   "greenhouse-stripe-8186367": {
     "is_internship": true,
@@ -4956,14 +4956,14 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-stripe-8333122": {
+  "greenhouse-stripe-8333074": {
     "is_internship": true,
     "engineering_relevant": true,
     "majors": [
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8333074": {
+  "greenhouse-stripe-8333122": {
     "is_internship": true,
     "engineering_relevant": true,
     "majors": [
@@ -5089,12 +5089,12 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-stripe-8301264": {
+  "greenhouse-stripe-8337362": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-stripe-8337362": {
+  "greenhouse-stripe-8301264": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -5236,14 +5236,14 @@
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8130867": {
+  "greenhouse-stripe-8130883": {
     "is_internship": true,
     "engineering_relevant": true,
     "majors": [
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8130883": {
+  "greenhouse-stripe-8130867": {
     "is_internship": true,
     "engineering_relevant": true,
     "majors": [
@@ -5257,14 +5257,14 @@
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8128745": {
+  "greenhouse-stripe-8130805": {
     "is_internship": true,
     "engineering_relevant": true,
     "majors": [
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8130805": {
+  "greenhouse-stripe-8128745": {
     "is_internship": true,
     "engineering_relevant": true,
     "majors": [
@@ -5292,6 +5292,13 @@
       "General/Other"
     ]
   },
+  "greenhouse-stripe-8130881": {
+    "is_internship": false,
+    "engineering_relevant": true,
+    "majors": [
+      "General/Other"
+    ]
+  },
   "greenhouse-stripe-8130922": {
     "is_internship": false,
     "engineering_relevant": true,
@@ -5299,7 +5306,7 @@
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8130881": {
+  "greenhouse-stripe-8128744": {
     "is_internship": false,
     "engineering_relevant": true,
     "majors": [
@@ -5310,13 +5317,6 @@
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
-  },
-  "greenhouse-stripe-8128744": {
-    "is_internship": false,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other"
-    ]
   },
   "greenhouse-stripe-8157838": {
     "is_internship": false,
@@ -6544,14 +6544,6 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "external-greenhouse:samsungsemiconductor:8046887003": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "Computer Engineering",
-      "General/Other"
-    ]
-  },
   "external-workday:centene:/job/Remote-MO/Portfolio-Data-Analyst-Intern--Undergraduate---Summer-2027-_1667733-1": {
     "is_internship": true,
     "engineering_relevant": true,
@@ -6647,61 +6639,10 @@
       "General/Other"
     ]
   },
-  "external-ashby:subtotal:3891929c-0ee6-46ea-a833-4efba2862801": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other"
-    ]
-  },
-  "external-greenhouse:gardacp:6238021004": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other"
-    ]
-  },
-  "external-greenhouse:usafacts:4472154009": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other",
-      "Computer Engineering"
-    ]
-  },
-  "external-workday:asml:/job/San-Diego-CA-USA/Internship--Software-Development-Engineer-in-Test_J-00354459": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other"
-    ]
-  },
-  "external-workday:asml:/job/San-Diego-CA-USA/Internship-Co-Op--Data-Engineer_J-00355626": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other"
-    ]
-  },
   "external-oracle:epyc.fa.us2.oraclecloud.com:167672": {
     "is_internship": true,
     "engineering_relevant": true,
     "majors": [
-      "General/Other"
-    ]
-  },
-  "external-smartrecruiters:Intuitive:744000158312151": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other"
-    ]
-  },
-  "external-smartrecruiters:Intuitive:744000158313919": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "Computer Engineering",
       "General/Other"
     ]
   },
@@ -6713,39 +6654,7 @@
       "Mechanical Engineering"
     ]
   },
-  "external-workday:leidos:/job/Denver-CO/Energy---Infrastructure-Consulting-Summer-Intern_R-00195653-1": {
-    "is_internship": true,
-    "engineering_relevant": false,
-    "majors": []
-  },
-  "external-workday:leidos:/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00195576": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other"
-    ]
-  },
-  "external-workday:leidos:/job/Framingham-MA/Energy---Infrastructure-Consulting-Summer-Intern_R-00195678": {
-    "is_internship": true,
-    "engineering_relevant": false,
-    "majors": []
-  },
   "external-workable:coldquanta:EB77DE8198": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "Computer Engineering",
-      "General/Other"
-    ]
-  },
-  "external-workday:allegion:/job/Golden-CO/Summer-Intern---Software-Engineering---Quality-Assurance_JR37472-1": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other"
-    ]
-  },
-  "external-workday:allegion:/job/Golden-CO/Summer-Intern---Software-Systems-Engineering_JR37395-1": {
     "is_internship": true,
     "engineering_relevant": true,
     "majors": [
@@ -10303,13 +10212,6 @@
     "engineering_relevant": true,
     "majors": [
       "Computer Engineering",
-      "General/Other"
-    ]
-  },
-  "external-ashby:voleon:57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6": {
-    "is_internship": true,
-    "engineering_relevant": true,
-    "majors": [
       "General/Other"
     ]
   },

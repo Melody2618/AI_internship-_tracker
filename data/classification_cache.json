@@ -189,6 +189,13 @@
     "engineering_relevant": false,
     "majors": []
   },
+  "greenhouse-anthropic-5391021008": {
+    "is_internship": false,
+    "engineering_relevant": true,
+    "majors": [
+      "General/Other"
+    ]
+  },
   "greenhouse-anthropic-5391016008": {
     "is_internship": false,
     "engineering_relevant": true,
@@ -197,13 +204,6 @@
     ]
   },
   "greenhouse-anthropic-5423029008": {
-    "is_internship": false,
-    "engineering_relevant": true,
-    "majors": [
-      "General/Other"
-    ]
-  },
-  "greenhouse-anthropic-5391021008": {
     "is_internship": false,
     "engineering_relevant": true,
     "majors": [
@@ -349,7 +349,7 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-anthropic-5231205008": {
+  "greenhouse-anthropic-5460524008": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -374,7 +374,7 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-anthropic-5460524008": {
+  "greenhouse-anthropic-5231205008": {
     "is_internship": false,
     "engineering_relevant": false,
     "majors": []
@@ -444,14 +444,14 @@
       "General/Other"
     ]
   },
-  "greenhouse-anthropic-5198108008": {
+  "greenhouse-anthropic-5198074008": {
     "is_internship": false,
     "engineering_relevant": true,
     "majors": [
       "General/Other"
     ]
   },
-  "greenhouse-anthropic-5198074008": {
+  "greenhouse-anthropic-5198108008": {
     "is_internship": false,
     "engineering_relevant": true,
     "majors": [
@@ -3975,14 +3975,14 @@
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8267102": {
+  "greenhouse-stripe-8203966": {
     "is_internship": false,
     "engineering_relevant": true,
     "majors": [
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8203966": {
+  "greenhouse-stripe-8267102": {
     "is_internship": false,
     "engineering_relevant": true,
     "majors": [
@@ -4025,14 +4025,14 @@
     "engineering_relevant": false,
     "majors": []
   },
-  "greenhouse-stripe-8333122": {
+  "greenhouse-stripe-8333074": {
     "is_internship": true,
     "engineering_relevant": true,
     "majors": [
       "General/Other"
     ]
   },
-  "greenhouse-stripe-8333074": {
+  "greenhouse-stripe-8333122": {
     "is_internship": true,
     "engineering_relevant": true,
     "majors": [
